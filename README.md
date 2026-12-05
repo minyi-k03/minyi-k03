@@ -11,7 +11,7 @@
 -  **ML/DL: PyTorch, Hugging Face Transformers**
 -  **LLM: LangChain,Langraph, PEFT, LoRA,QLoRA**
 -  **Tools: Git, GitHub, Docker, Colab**
--  **AI Engineer | Applied AI · AX Engineer**
+- **Target Roles:** AI Engineer, Applied AI Engineer, AX Engineer
 
 ---
 
