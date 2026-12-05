@@ -1,6 +1,7 @@
 #  안녕하세요, 고용민입니다.
 
 🎓 **B.S. Student, Dept. of Software, Sangmyung University**
+
 🎯 **Target Roles: AI Engineer · Applied AI Engineer · AX Engineer**
 
 단순한 모델 호출을 넘어, 에이전트 하네스(Harness) 설계, 정량적 평가 파이프라인 구축, 비용·지연시간 최적화를 통해 실제 동작하는 AI 시스템 구축을 좋아합니다.
