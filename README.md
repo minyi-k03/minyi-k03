@@ -20,7 +20,7 @@
 
 ## 🧑‍💻 Projects
 
-- **[M(EBA) : 같은 7B 모델로 정확도를 15.8%p 올린 질의응답 에이전트](https://github.com/minyi-k03/Intelligence-Software-Project)** (2026.11 ~ 2026.12)
+- **[M(EBA) : 같은 7B 모델로 정확도를 15.8%p 올린 질의응답 에이전트](https://github.com/minyi-k03/Intelligence-Software-Project)** **(2026.11 ~ 2026.12)**
 
   모델(Qwen2.5-7B 4-bit)은 고정하고 에이전트 코드만 바꿔 표준 ReAct 대비 **정확도 50.8% → 66.7%** (McNemar p < 0.001), **모델 호출 6% · 입력 토큰 30% 감소**를 달성했습니다.
 
@@ -31,7 +31,7 @@
 
   <br>
 
-- **[Layer Fusion Study : 사전학습 언어모델의 여러 층을 섞으면 분류가 좋아질까?](https://github.com/minyi-k03/DeepLearning-Project)** (2026.11 ~ 2026.12)
+- **[Layer Fusion Study : 사전학습 언어모델의 여러 층을 섞으면 분류가 좋아질까?](https://github.com/minyi-k03/DeepLearning-Project)** **(2026.11 ~ 2026.12)**
 
   고정된 ModernBERT-base의 층 표현 23개를 결합하는 6가지 방식을 MNLI · SST-2 · IMDB에서 **120회 실험**으로 비교했습니다. 층 가중치 결합이 마지막 층보다 MNLI 오차율을 **1.66%p** 낮췄고(5/5 시드 유의) 파인튜닝하면 이득이 사라진다는 것을 확인했습니다.
 
