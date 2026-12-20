@@ -66,10 +66,3 @@
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black"/>
 
 **🛠 interested in** : LLM 에이전트 하네스 설계, 평가 파이프라인 · 측정 신뢰도, 추론 비용 · 지연시간 최적화
-
-<br>
-
-## 📈 Stats
-
-<a href="https://github.com/minyi-k03"><img src="https://github-readme-stats.vercel.app/api?username=minyi-k03&show_icons=true&theme=github&hide_border=true&include_all_commits=true" height="165" alt="GitHub Stats"/></a>
-<a href="https://github.com/minyi-k03"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=minyi-k03&layout=compact&theme=github&hide_border=true" height="165" alt="Top Languages"/></a>
