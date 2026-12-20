@@ -1,6 +1,6 @@
 ## 👋 Introduction
 
-- **Name** : 고용민 (Yongmin Go)
+- **Name** : 고용민 (Yongmin Ko)
 - **University** : 상명대학교 소프트웨어학과 재학
 - **Target Roles** : AI Engineer · Applied AI Engineer · AX Engineer
 - **GitHub** : [@minyi-k03](https://github.com/minyi-k03)
