@@ -1,6 +1,8 @@
 ## 👋 고용민 (Yongmin Ko)
 
-**Inspiring AI Engineer · Applied AI Engineer · AX Engineer** 
+**[B.S]Dept of Software SangMyung University** 
+
+**Aspiring AI Engineer · Applied AI Engineer · AX Engineer** 
 
 > 모델을 호출하는 데서 그치지 않고 **에이전트 하네스 설계 → 정량 평가 파이프라인 → 비용 · 지연시간 최적화**까지, 실제로 동작하고 **숫자로 증명되는** AI 시스템을 만드는데 관심이 많습니다!!
 
