@@ -1,11 +1,8 @@
-## 👋 Introduction
+## 👋 고용민 (Yongmin Ko)
 
-- **Name** : 고용민 (Yongmin Ko)
-- **University** : **(B.S)** 상명대학교 소프트웨어학과 재학
-- **Target Roles** : AI Engineer · Applied AI Engineer · AX Engineer
-- **GitHub** : [@minyi-k03](https://github.com/minyi-k03)
+**AI Engineer · Applied AI Engineer · AX Engineer 지망** · 상명대학교 소프트웨어학과
 
-> 단순한 모델 호출을 넘어 **에이전트 하네스 설계**, **정량적 평가 파이프라인 구축**, **비용·지연시간 최적화**를 통해 실제로 동작하는 AI 시스템을 만드는 일을 좋아합니다.
+> 모델을 호출하는 데서 그치지 않고 **에이전트 하네스 설계 → 정량 평가 파이프라인 → 비용 · 지연시간 최적화**까지, 실제로 동작하고 **숫자로 증명되는** AI 시스템을 만듭니다.
 
 <br>
 
@@ -13,41 +10,41 @@
 
 | 활동 | 기간 | 비고 |
 | :--- | :---: | :--- |
-| **CGVI Lab 학부연구생** | 2026.07 ~ | AI · 컴퓨터 그래픽스 논문 서베이 및 코드 포팅 |
+| **CGVI Lab 학부연구생** | 2025.06 ~ | AI · 컴퓨터 그래픽스 논문 서베이 및 코드 포팅 |
 | **상명대학교 소프트웨어학과** | 재학 중 | 학사 |
 
 ---
 
 ## 🧑‍💻 Projects
 
-- **[M(EBA) : 같은 7B 모델로 정확도를 15.8%p 올린 질의응답 에이전트](https://github.com/minyi-k03/Intelligence-Software-Project)** **(2026.11 ~ 2026.12)**
+### [M(EBA) — 같은 7B 모델로 정확도를 15.8%p 올린 질의응답 에이전트](https://github.com/minyi-k03/Intelligence-Software-Project)
+`2026.11 ~ 2026.12` · `팀장 (4인)` · `LangGraph` `LangChain` `Ollama` `BM25` `pytest`
 
-  모델(Qwen2.5-7B 4-bit)은 고정하고 에이전트 코드만 바꿔 표준 ReAct 대비 **정확도 50.8% → 66.7%** (McNemar p < 0.001), **모델 호출 6% · 입력 토큰 30% 감소**를 달성했습니다.
+<img src="https://raw.githubusercontent.com/minyi-k03/Intelligence-Software-Project/main/docs/reports/figures/fig2_accuracy.png" width="560" alt="파이프라인별 정확도">
 
-  → ***role*** : 팀장 (4인). 평가 세트 해시 고정, 문항 단위로 이어서 도는 측정 러너, 라우터 설계, LangGraph 전체 통합. 기준 에이전트가 검색을 한 번도 하지 않는 버그를 찾아 비교를 공정하게 바로잡았고 절제 실험으로 성능 향상의 대부분(−27.5%p)이 라우터에서 나왔음을 확인했습니다.<br>
-  → ***Skills*** : Python, LangGraph, LangChain, Ollama, BM25, pytest, McNemar 검정, Colab
+- **결과** 정확도 **50.8% → 66.7%**, 모델 호출 6% · 입력 토큰 30% 감소 (Qwen2.5-7B 4-bit 고정)
+- **내 역할** 평가 세트 해시 고정, Colab이 끊겨도 이어서 도는 측정 러너, 라우터 설계, LangGraph 전체 통합
+- **핵심 판단** 기준 에이전트가 검색을 한 번도 안 하는 버그를 찾아 비교를 공정하게 바로잡음 · 절제 실험으로 향상의 대부분(−27.5%p)이 라우터에서 나왔음을 확인
 
-  <img src="https://raw.githubusercontent.com/minyi-k03/Intelligence-Software-Project/main/docs/reports/figures/fig2_accuracy.png" width="600" alt="파이프라인별 정확도">
+<br>
 
-  <br>
+### [Layer Fusion Study — 사전학습 언어모델의 여러 층을 섞으면 분류가 좋아질까?](https://github.com/minyi-k03/DeepLearning-Project)
+`2026.11 ~ 2026.12` · `2인` · `PyTorch` `Transformers` `pytest` `GitHub Actions` `Docker`
 
-- **[Layer Fusion Study : 사전학습 언어모델의 여러 층을 섞으면 분류가 좋아질까?](https://github.com/minyi-k03/DeepLearning-Project)** **(2026.11 ~ 2026.12)**
+<img src="https://raw.githubusercontent.com/minyi-k03/DeepLearning-Project/main/docs/report/figures/fig0_architecture.png" width="560" alt="층 결합 파이프라인">
 
-  고정된 ModernBERT-base의 층 표현 23개를 결합하는 6가지 방식을 MNLI · SST-2 · IMDB에서 **120회 실험**으로 비교했습니다. 층 가중치 결합이 마지막 층보다 MNLI 오차율을 **1.66%p** 낮췄고(5/5 시드 유의) 파인튜닝하면 이득이 사라진다는 것을 확인했습니다.
+- **결과** 층 가중치 결합이 마지막 층 대비 MNLI 오차율 **−1.66%p** (5/5 시드 유의), 파인튜닝하면 이득이 사라짐
+- **내 역할** 결합 방식 6종(B0, F1–F4, B0+) 구현, 판정 규칙 사전 고정, 가설 판정 · 분석 · 시각화, 최종 보고서
+- **핵심 판단** 파라미터 수를 맞춘 대조군을 넣어 "결합 그 자체의 효과"라는 단정을 스스로 유보
 
-  → ***role*** : 모델 · 결합 방식(B0, F1–F4, B0+) 구현, 판정 규칙 사전 고정, 가설 판정 · 결과 분석 · 시각화, 최종 보고서. 파라미터 수를 맞춘 대조군으로 "결합 그 자체의 효과"라는 단정을 스스로 유보했습니다.<br>
-  → ***Skills*** : Python, PyTorch, Hugging Face Transformers · Datasets, pytest, GitHub Actions, Docker
+<br>
 
-  <img src="https://raw.githubusercontent.com/minyi-k03/DeepLearning-Project/main/docs/report/figures/fig0_architecture.png" width="600" alt="층 결합 파이프라인">
+### [CGVI Lab Research Archive](https://github.com/minyi-k03/CGVI-Lab-Research-Archieve)
+`2025.06 ~` · `학부연구생` · `PyTorch` `Diffusion` `CLIP`
 
-  <br>
+<img src="https://raw.githubusercontent.com/minyi-k03/CGVI-Lab-Research-Archieve/main/SIGGRAPH_2025_SwiftSketch/assets/swiftsketch_teaser.png" width="560" alt="SwiftSketch 스케치 생성 과정">
 
-- **[CGVI Lab Research Archive](https://github.com/minyi-k03/CGVI-Lab-Research-Archieve)** (2026.07 ~)
-
-  학부연구생으로 참여한 연구실에서 AI · 컴퓨터 그래픽스 논문을 서베이하고 공개 코드를 포팅한 기록입니다.
-
-  → ***SwiftSketch (SIGGRAPH 2025)*** : 이미지 → 벡터 스케치 생성 디퓨전 모델 서베이 및 포팅<br>
-  → ***Skills*** : Python, PyTorch, Diffusion Model, CLIP
+- **SwiftSketch (SIGGRAPH 2025)** 이미지 → 벡터 스케치를 0.5초에 생성하는 디퓨전 모델 서베이(56장 발표) 및 공개 코드 포팅
 
 <br>
 
