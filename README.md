@@ -1,6 +1,6 @@
 ## 👋 고용민 (Yongmin Ko)
 
-**[B.S]Dept of Software SangMyung University** 
+**[B.S]Dept of Software Sangmyung University** 
 
 **Aspiring AI Engineer · Applied AI Engineer · AX Engineer** 
 
