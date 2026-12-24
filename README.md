@@ -20,7 +20,13 @@
 ## 🧑‍💻 Projects
 
 ### [M(EBA) — 같은 7B 모델로 정확도를 15.8%p 올린 질의응답 에이전트](https://github.com/minyi-k03/Intelligence-Software-Project)
-`2026.11 ~ 2026.12` · `팀장 (4인)` · `LangGraph` `LangChain` `Ollama` `BM25` `pytest`
+`2026.11 ~ 2026.12` · `팀장 (4인)`
+
+![LangGraph](https://img.shields.io/badge/LangGraph-agent-1C3C3C?logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-ChatOllama-1C3C3C?logo=langchain&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-Qwen2.5--7B-000000?logo=ollama&logoColor=white)
+![BM25](https://img.shields.io/badge/BM25-retrieval-5A67D8)
+![pytest](https://img.shields.io/badge/pytest-test-0A9EDC?logo=pytest&logoColor=white)
 
 <img src="https://raw.githubusercontent.com/minyi-k03/Intelligence-Software-Project/main/docs/reports/figures/fig2_accuracy.png" width="560" alt="파이프라인별 정확도">
 
@@ -31,7 +37,13 @@
 <br>
 
 ### [Layer Fusion Study — 사전학습 언어모델의 여러 층을 섞으면 분류가 좋아질까?](https://github.com/minyi-k03/DeepLearning-Project)
-`2026.11 ~ 2026.12` · `2인` · `PyTorch` `Transformers` `pytest` `GitHub Actions` `Docker`
+`2026.11 ~ 2026.12` · `2인`
+
+![PyTorch](https://img.shields.io/badge/PyTorch-2.15-EE4C2C?logo=pytorch&logoColor=white)
+![Transformers](https://img.shields.io/badge/Transformers-5.23-FFD21E?logo=huggingface&logoColor=FFD21E)
+![pytest](https://img.shields.io/badge/pytest-9.2-0A9EDC?logo=pytest&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-CI-2088FF?logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Dev%20Container-2496ED?logo=docker&logoColor=white)
 
 <img src="https://raw.githubusercontent.com/minyi-k03/DeepLearning-Project/main/docs/report/figures/fig0_architecture.png" width="560" alt="층 결합 파이프라인">
 
@@ -42,7 +54,11 @@
 <br>
 
 ### [CGVI Lab Research Archive](https://github.com/minyi-k03/CGVI-Lab-Research-Archieve)
-`2025.06 ~` · `학부연구생` · `PyTorch` `Diffusion` `CLIP`
+`2025.06 ~` · `학부연구생`
+
+![PyTorch](https://img.shields.io/badge/PyTorch-porting-EE4C2C?logo=pytorch&logoColor=white)
+![Diffusion](https://img.shields.io/badge/Diffusion-SwiftSketch-6E40C9)
+![CLIP](https://img.shields.io/badge/CLIP-image%20encoder-412991)
 
 <img src="https://raw.githubusercontent.com/minyi-k03/CGVI-Lab-Research-Archieve/main/SIGGRAPH_2025_SwiftSketch/assets/swiftsketch_teaser.png" width="560" alt="SwiftSketch 스케치 생성 과정">
 
